@@ -1,4 +1,4 @@
-# Hyper-V to Azure environment Configuration# 
+# Hyper-V to Azure environment Configuration 
 * Domain Controllers: 2 VMs (DC01, DC02) - 2 vCPU, 4GB RAM, 120GB
 * FS01 (2 vCPU, 4GB RAM, 60GB OS + 200GB Data Disk) - File Server, DFS Namespace
 * RRAS01 (2 vCPU, 2GB RAM, 60GB OS Disk) - VPN/Routing Server (2 vNICs)
